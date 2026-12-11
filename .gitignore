@@ -5,3 +5,5 @@ node_modules
 *.db
 playwright-report
 test-results
+scratch/
+*.tsbuildinfo

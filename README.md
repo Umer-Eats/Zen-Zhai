@@ -32,6 +32,21 @@ Create a Turso database and token and populate `TURSO_DATABASE_URL` and `TURSO_A
 
 Import this folder as a Next.js project and set the variables from `.env.example` in Vercel settings. Redeploy after changing Firebase public variables, which are compiled into the client. `.env.local` is git-ignored. The included key is stored only there. Deploying and provisioning third-party accounts are not performed by this project.
 
+## Original website font
+
+Zen Zhai Brush is an original Latin display and text font inspired by Chinese
+calligraphy: broad downstrokes, lighter cross strokes, tapered terminals, and
+a gentle brush angle. The 52 upper/lowercase letterforms are drawn in
+`scripts/create-brush-font.mjs`; regenerate the bundled OpenType font with
+`node scripts/create-brush-font.mjs`. Numbers, punctuation, and characters
+outside the Latin alphabet use the existing fallback fonts. The small logo
+subtitle and painting footer retain a plain font for legibility.
+The font license is in `public/fonts/zen-zhai-brush-LICENSE.txt`.
+
 ## Verification
+
+After `npm run build`, run `node scripts/review-home.mjs` for an isolated local
+preview check. It verifies the homepage changes, responsive widths, font loading,
+themes, navigation, favorites, and property dialog, and saves screenshots in `scratch/`.
 
 `npm test` checks missing-evidence scoring and the RealtyAPI adapter. `node scripts/check.mjs` exercises desktop/mobile navigation, favorites, galleries, filters, and theme behavior against a running app using `/usr/bin/chromium`. Browser screenshots go to `scratch/`.

@@ -1,4 +1,12 @@
 @font-face {
+  font-family: 'Zen Zhai Brush';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/zen-zhai-brush.otf') format('opentype');
+  unicode-range: U+0020, U+0041-005A, U+0061-007A;
+}
+@font-face {
   font-family: 'Cormorant Garamond';
   font-style: italic;
   font-weight: 400;

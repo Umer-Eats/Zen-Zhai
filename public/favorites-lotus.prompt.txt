@@ -1,0 +1,5 @@
+Tool: built-in image_gen
+Reference: user-supplied lotus painting (style and subject reference only).
+Asset: public/favorites-lotus.png
+
+Use case: stylized-concept. Asset type: background artwork for the Favorites tab of a calm Chinese-inspired real estate website. Create an original traditional Chinese gongbi and ink-wash lotus pond painting inspired by the supplied reference: delicate pale pink and white lotus blossoms with yellow stamens, large overlapping emerald and sage lotus leaves with fine veins, a small red dragonfly, misty blue-gray water and subtle aged rice-paper texture. Wide landscape composition, 1536x1024: concentrate richly detailed lotus leaves and flowers along the lower edge and right side, leaving the upper and central area airy and pale for UI text. Elegant restrained pigments, soft atmospheric washes, handcrafted botanical detail. Full bleed, no frame, no calligraphy, no seals, no writing, no watermark. Input image is a style and subject reference only.
